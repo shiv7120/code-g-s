@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A scenic view of rolling hills at sunset",
+      "imageUrl": "https://images.unsplash.com/photo-1506528388886-73c3a762ae8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb2xsaW5nJTIwaGlsbHN8ZW58MHx8fHwxNzcxMzE4NTI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rolling hills"
+    },
+    {
+      "id": "cabin-1",
+      "description": "A modern cabin nestled in a pine forest at dusk.",
+      "imageUrl": "https://images.unsplash.com/photo-1767284933117-70a1cba02bf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FiaW4lMjBmb3Jlc3R8ZW58MHx8fHwxNzcxMzE3ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cabin forest"
+    },
+    {
+      "id": "lodge-1",
+      "description": "A grand lodge with stunning mountain views under a clear blue sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1688184510272-d287551e2b73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsb2RnZSUyMG1vdW50YWlufGVufDB8fHx8MTc3MTMxNzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lodge mountain"
+    },
+    {
+      "id": "cabin-2",
+      "description": "A cozy cabin with a warm glow from the windows, situated by a river.",
+      "imageUrl": "https://images.unsplash.com/photo-1705372334339-b9a3a082776e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWJpbiUyMHJpdmVyfGVufDB8fHx8MTc3MTMxNzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cabin river"
+    },
+    {
+      "id": "lodge-2",
+      "description": "A luxury chalet with a large deck overlooking snowy mountains.",
+      "imageUrl": "https://images.unsplash.com/photo-1707402113721-82749d4d4499?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGFsZXQlMjBzbm93fGVufDB8fHx8MTc3MTMxNzgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chalet snow"
+    },
+    {
+      "id": "cabin-3",
+      "description": "A rustic log cabin surrounded by autumn foliage next to a creek.",
+      "imageUrl": "https://images.unsplash.com/photo-1731508497916-4731dc064db5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWJpbiUyMGF1dHVtbnxlbnwwfHx8fDE3NzEzMTc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cabin autumn"
+    },
+    {
+      "id": "lodge-3",
+      "description": "A stylish A-frame cabin in the woods with large windows.",
+      "imageUrl": "https://images.unsplash.com/photo-1542213597-907452a798df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhLWZyYW1lJTIwY2FiaW58ZW58MHx8fHwxNzcxMjAzNDg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "a-frame cabin"
+    },
+    {
+      "id": "adventure-map",
+      "description": "A vintage-style map of the world, inviting adventure.",
+      "imageUrl": "https://images.unsplash.com/photo-1622455251141-8b2e3a2fd903?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b3JsZCUyMG1hcCUyMGFkdmVudHVyZXxlbnwwfHx8fDE3NzEzMTkwNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "world map adventure"
+    }
+  ]
+}
